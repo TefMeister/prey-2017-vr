@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: phunkaeg's PreyVR unchanged (newest pre-release 2026-09-29, last commit 2026-09-18); pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: no new PreyVR release, but its collab/integration branch got a full-body IK commit on 2026-12-02; no news of fholger's Prey VR; pointer in engine-research/inbox/.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: phunkaeg's PreyVR unchanged (newest pre-release 2026-09-29, last commit 2026-09-18); pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: phunkaeg's PreyVR last push 2026-10-26, no new release; no public news of fholger's Prey VR; nothing new._
 
